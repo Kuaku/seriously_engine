@@ -1,0 +1,13 @@
+# Build directory
+build/
+
+# Build artifacts
+*.o
+*.obj
+
+# VSCode settings (optional - remove if you want to commit these)
+# .vscode/
+
+# OS specific
+.DS_Store
+Thumbs.db
